@@ -38,7 +38,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <h3 className="font-semibold text-lg mb-1">Telefone / WhatsApp</h3>
-                  <p className="text-gray-300">(21) 99999-9999</p>
+                  <p className="text-gray-300">(21) 966779832</p>
                 </div>
               </div>
 
@@ -120,7 +120,7 @@ export default function Contact() {
                   value={formData.phone}
                   onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                   className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#11118a] focus:border-transparent outline-none transition-all"
-                  placeholder="(21) 99999-9999"
+                  placeholder="(21) 966779832"
                   required
                 />
               </div>

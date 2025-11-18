@@ -13,7 +13,7 @@ export default function Footer() {
           <div>
             <h4 className="font-semibold text-lg mb-4">Contato</h4>
             <div className="space-y-2 text-gray-400">
-              <p>(21) 99999-9999</p>
+              <p>(21) 966779832/p>
               <p>contato@ledmaxi.com.br</p>
               <p>instagram: ledmaxi_rio</p>
             </div>

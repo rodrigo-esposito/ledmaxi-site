@@ -27,9 +27,9 @@ const FAQ_RESPONSES: Record<string, string> = {
   'serviços': 'Oferecemos: veiculação em painéis LED, gerenciamento de campanhas, produção de vinhetas exclusivas, criação de peças criativas, edição de vídeo e tratamento de imagens. Tudo conforme seu orçamento!',
   'quantos clientes': 'Atendemos dezenas de empresas locais e regionais, com resultados comprovados de aumento de visibilidade e vendas. Nossos painéis impactam mais de 10 mil pessoas diariamente!',
   'clientes': 'Atendemos dezenas de empresas locais e regionais, com resultados comprovados de aumento de visibilidade e vendas. Nossos painéis impactam mais de 10 mil pessoas diariamente!',
-  'como fazer negócios': 'É simples! Entre em contato pelo WhatsApp (21) 99999-9999, e-mail contato@ledmaxi.com.br ou pelo formulário do site. Você fornece suas necessidades, fazemos o orçamento, gerenciamos tudo e criamos conteúdo exclusivo para sua marca!',
-  'negócios': 'É simples! Entre em contato pelo WhatsApp (21) 99999-9999, e-mail contato@ledmaxi.com.br ou pelo formulário do site. Você fornece suas necessidades, fazemos o orçamento, gerenciamos tudo e criamos conteúdo exclusivo para sua marca!',
-  'contato': 'Você pode nos contatar pelo WhatsApp (21) 99999-9999, e-mail contato@ledmaxi.com.br ou pelo formulário na página. Estamos prontos para atender!',
+  'como fazer negócios': 'É simples! Entre em contato pelo WhatsApp (21) 966779832, e-mail contato@ledmaxi.com.br ou pelo formulário do site. Você fornece suas necessidades, fazemos o orçamento, gerenciamos tudo e criamos conteúdo exclusivo para sua marca!',
+  'negócios': 'É simples! Entre em contato pelo WhatsApp (21) 966779832, e-mail contato@ledmaxi.com.br ou pelo formulário do site. Você fornece suas necessidades, fazemos o orçamento, gerenciamos tudo e criamos conteúdo exclusivo para sua marca!',
+  'contato': 'Você pode nos contatar pelo WhatsApp (21) 966779832, e-mail contato@ledmaxi.com.br ou pelo formulário na página. Estamos prontos para atender!',
   'quanto custa': 'Os valores variam conforme suas necessidades: tempo de exibição, frequência, serviços adicionais de criação de vinhetas e marcas animadas. Solicite um orçamento personalizado sem compromisso!',
   'preço': 'Os valores variam conforme suas necessidades: tempo de exibição, frequência, serviços adicionais de criação de vinhetas e marcas animadas. Solicite um orçamento personalizado sem compromisso!',
   'valor': 'Os valores variam conforme suas necessidades: tempo de exibição, frequência, serviços adicionais de criação de vinhetas e marcas animadas. Solicite um orçamento personalizado sem compromisso!',
@@ -52,7 +52,7 @@ export default function ChatBot({ isOpen, onClose }: ChatBotProps) {
     for (const [key, response] of Object.entries(FAQ_RESPONSES)) {
       if (lowerMessage.includes(key)) return response;
     }
-    return 'Desculpe, não entendi sua pergunta. Você pode perguntar sobre: quem somos, onde ficamos, nossos serviços, clientes, como fazer negócios, preços e muito mais! Ou entre em contato direto pelo WhatsApp (21) 99999-9999.';
+    return 'Desculpe, não entendi sua pergunta. Você pode perguntar sobre: quem somos, onde ficamos, nossos serviços, clientes, como fazer negócios, preços e muito mais! Ou entre em contato direto pelo WhatsApp (21) 966779832.';
   };
 
   const handleSend = () => {
