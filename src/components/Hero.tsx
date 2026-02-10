@@ -4,7 +4,7 @@ export default function Hero() {
   const [isVideoLoaded, setIsVideoLoaded] = useState(false);
 
   const handleWhatsApp = () => {
-    const phone = '5521999999999';
+    const phone = '5521966779832';
     const message = encodeURIComponent('Olá! Gostaria de solicitar um orçamento.');
     const url = `https://wa.me/${phone}?text=${message}`;
     window.open(url, '_blank');

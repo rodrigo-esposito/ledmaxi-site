@@ -2,7 +2,7 @@ import { MessageCircle } from 'lucide-react';
 
 export default function WhatsAppButton() {
   const handleWhatsAppClick = () => {
-    window.open('https://wa.me/5521999999999?text=Olá! Gostaria de saber mais sobre os serviços da LEDMAXI', '_blank');
+    window.open('https://wa.me/5521966779832?text=Olá! Gostaria de saber mais sobre os serviços da LEDMAXI', '_blank');
   };
 
   return (
